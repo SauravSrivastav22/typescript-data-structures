@@ -1,0 +1,13 @@
+{
+  "name": "typescript-data-structures",
+  "version": "1.0.0",
+  "description": "Common data structures implemented in TypeScript with generics.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc --noEmit && node --test --loader ts-node/esm"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
